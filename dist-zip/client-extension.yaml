@@ -1,0 +1,16 @@
+assemble:
+    -
+        from: build/static
+        into: static
+goblin-calculator:
+    cssURLs:
+        - css/index.css
+    friendlyURLMapping: goblin-calculator
+    htmlElementName: goblin-calculator
+    instanceable: false
+    name: Goblin Calculator
+    portletCategoryName: category.client-extensions
+    type: customElement
+    urls:
+        - js/index.js
+    useESM: true
